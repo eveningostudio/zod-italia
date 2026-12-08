@@ -36,13 +36,17 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:coverage": "vitest run --coverage",
-    "check:package": "publint --strict && attw --pack . --profile esm-only"
+    "check:package": "publint --strict && attw --pack . --profile esm-only",
+    "changeset": "changeset",
+    "version-packages": "changeset version && prettier --write CHANGELOG.md .changeset",
+    "prepack": "npm run build"
   },
   "peerDependencies": {
     "zod": "^4.1.0"
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
+    "@changesets/cli": "^3.1.0",
     "@types/node": "^26.6.11",
     "@types/validator": "^13.15.11",
     "@vitest/coverage-v8": "^5.1.2",
@@ -57,5 +61,16 @@
     "validator": "^13.15.35",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eveningostudio/zod-italia.git"
+  },
+  "homepage": "https://github.com/eveningostudio/zod-italia#readme",
+  "bugs": {
+    "url": "https://github.com/eveningostudio/zod-italia/issues"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
