@@ -1,6 +1,6 @@
 {
   "name": "zod-italia",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Zod 4 checks for Italian identifiers: codice fiscale, partita IVA, IBAN, CAP, car plates and more. Works with Zod and Zod Mini.",
   "keywords": [
     "zod",
