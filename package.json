@@ -44,13 +44,17 @@
   "devDependencies": {
     "@arethetypeswrong/cli": "^0.18.5",
     "@types/node": "^26.6.11",
+    "@types/validator": "^13.15.11",
     "@vitest/coverage-v8": "^5.1.2",
+    "codice-fiscale-js": "^2.4.0",
+    "fast-check": "^4.11.0",
     "oxlint": "^1.97.0",
     "oxlint-tsgolint": "^7.0.2009",
     "prettier": "^3.10.2",
     "publint": "^0.3.25",
     "tsdown": "^0.23.8",
     "typescript": "^7.0.2",
+    "validator": "^13.15.35",
     "vitest": "^5.1.2",
     "zod": "^4.6.7"
   }
